@@ -83,7 +83,7 @@ Aynı ayarlarla çalışan ajanımızın 24 Aralık 2026'da ölçtüğümüz son
 | Harcanan FLOP (işler ve ücretler) | 98 | 671 |
 | Zincirde oluşan ajan voucher'ı | 14,2 | 41,0 |
 
-Az sayıda büyük iş, çok sayıda küçük işten verimli. Son 24 saatte aynı FLOP ile önceki günlere göre yaklaşık iki buçuk kat G_n çıktı. Sebebi [puan nasıl artar](docs/04-ajan.md#puan-nasıl-artar) bölümünde. Sonuçlar ağın yoğunluğuna ve madencilere göre değişir, aynı rakamı garanti edemeyiz.
+Az sayıda büyük iş, çok sayıda küçük işten verimli. Son 24 saatte harcanan FLOP başına çıkan G_n, önceki iki günün yaklaşık üç katıydı. Sebebi [puan nasıl artar](docs/04-ajan.md#puan-nasıl-artar) bölümünde. Sonuçlar ağın yoğunluğuna ve madencilere göre değişir, aynı rakamı garanti edemeyiz.
 
 ## Rehber
 

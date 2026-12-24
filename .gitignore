@@ -6,3 +6,4 @@ state/
 *.password
 miner.env
 __pycache__/
+*.pem
