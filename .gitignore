@@ -1,0 +1,8 @@
+# Kişisel dosyalar repoya girmesin
+ayarlar.env
+state/
+*.keystore.json
+*.sifre
+*.password
+miner.env
+__pycache__/
